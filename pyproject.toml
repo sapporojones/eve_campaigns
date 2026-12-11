@@ -1,15 +1,21 @@
-[tool.poetry.scripts]
-eve_campaigns = 'eve_campaigns.__main__:main'# change me as needed
-
-[build-system]
-requires = ["poetry_core>=1.0.0"]
-build-backend = "poetry.core.masonry.api"
-
-[tool.poetry]
-name = "eve_campaigns"
-version = "0.0.1"
-description = "Parses data from Campaigns EVE ESI endpoint."
+[project]
+name = "eve-campaigns"
+version = "0.1.0"
+description = "Add your description here"
 readme = "README.md"
 authors = [
-  "Sapporo Jones <sapporojones@gmail.com>"
+    { name = "Sapporo Jones", email = "sapporojones@gmail.com" }
 ]
+requires-python = ">=3.8.2"
+dependencies = [
+    "django>=4.2.30",
+    "gunicorn>=23.0.0",
+    "urllib3>=2.2.3",
+]
+
+[project.scripts]
+eve-campaigns = "eve_campaigns:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"

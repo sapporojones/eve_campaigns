@@ -18,7 +18,8 @@
 
 <script type="text/javascript">
          $(document).ready(function() {
-         $('#timers_table').DataTable();
+         $('#timers_table').DataTable( {
+     } );
      } );
 </script>
 
@@ -48,4 +49,5 @@
     {% endfor %}
     </tbody>
 </table>
+<p>Last updated: {{ timestamp }}</p>
 {% endblock %}
